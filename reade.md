@@ -1,3 +1,3 @@
 # projeto calculadora ceintifica
 
-criado por Pedro
+criado por Pedrogit
